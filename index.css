@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Bảo mật - Chống bôi đen text */
+body {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* Cho phép chọn text ở các input, textarea */
+input, textarea {
+  -webkit-user-select: auto !important;
+  -moz-user-select: auto !important;
+  -ms-user-select: auto !important;
+  user-select: auto !important;
+}
+
+/* Chống in ấn */
+@media print {
+  body {
+    display: none !important;
+  }
+}
+
+.math-container img {
+  max-width: 100% !important;
+  height: auto !important;
+  display: inline-block;
+  vertical-align: middle;
+  margin: 6px 0;
+}
+
+.math-container table {
+  border-collapse: collapse !important;
+  margin: 12px 0 !important;
+}
+
+.math-container td, .math-container th {
+  border: 1px solid #e2e8f0 !important;
+  padding: 8px 12px !important;
+}
+
+.word-math-text {
+  font-family: "Times New Roman", "Cambria Math", "STIX Two Text", Georgia, serif;
+  font-size: 1.02em;
+  line-height: 1.65;
+  letter-spacing: 0;
+  text-rendering: optimizeLegibility;
+}
+
+.word-math-text :where(p, div, span, li, td, th) {
+  font-family: inherit;
+}
+
+.word-math-text :where(i, em) {
+  font-style: italic;
+}
+
+.word-math-text :where(b, strong) {
+  font-weight: 700;
+}
+
+.word-math-text mjx-container {
+  display: inline-block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  vertical-align: middle;
+  line-height: 1.2;
+}
+
+.word-math-text mjx-container[display="true"] {
+  display: block;
+  margin: 0.75rem 0;
+}
+
+.word-math-text mjx-container[jax="CHTML"] {
+  font-size: 1.02em;
+}
+
+.word-math-text .MathJax,
+.word-math-text mjx-mtext {
+  font-family: "Times New Roman", "Cambria Math", Georgia, serif !important;
+}

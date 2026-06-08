@@ -1,0 +1,218 @@
+components/AdminClassPanel.tsx(90,5): error TS18048: 'c.teacherName' is possibly 'undefined'.
+components/AdminClassPanel.tsx(159,32): error TS18048: 'cls.teacherName' is possibly 'undefined'.
+components/ExamRoom.tsx(69,12): error TS18048: 'room.timeLimit' is possibly 'undefined'.
+components/ExamRoom.tsx(143,21): error TS2345: Argument of type '{ id: string; } | null' is not assignable to parameter of type 'Submission'.
+  Type 'null' is not assignable to type 'Submission'.
+components/ExamRoom.tsx(188,23): error TS2345: Argument of type '{ id: string; }' is not assignable to parameter of type 'SetStateAction<Room>'.
+  Type '{ id: string; }' is missing the following properties from type 'Room': code, className, examId, showResultAfterSubmit, and 2 more.
+components/ExamRoom.tsx(189,36): error TS2339: Property 'status' does not exist on type '{ id: string; }'.
+components/ExamRoom.tsx(192,26): error TS2339: Property 'closesAt' does not exist on type '{ id: string; }'.
+components/ExamRoom.tsx(193,58): error TS2339: Property 'closesAt' does not exist on type '{ id: string; }'.
+components/ExamRoom.tsx(270,27): error TS18048: 'exam.questions' is possibly 'undefined'.
+components/ExamRoom.tsx(418,25): error TS18048: 'roomLive.timeLimit' is possibly 'undefined'.
+components/ExamRoom.tsx(502,25): error TS2362: The left-hand side of an arithmetic operation must be of type 'any', 'number', 'bigint' or an enum type.
+components/ExamRoom.tsx(502,25): error TS18048: 'a.number' is possibly 'undefined'.
+components/ExamRoom.tsx(502,36): error TS2363: The right-hand side of an arithmetic operation must be of type 'any', 'number', 'bigint' or an enum type.
+components/ExamRoom.tsx(502,36): error TS18048: 'b.number' is possibly 'undefined'.
+components/ExamRoom.tsx(517,26): error TS18048: 'exam.questions' is possibly 'undefined'.
+components/ExamRoom.tsx(736,35): error TS2362: The left-hand side of an arithmetic operation must be of type 'any', 'number', 'bigint' or an enum type.
+components/ExamRoom.tsx(736,35): error TS18048: 'q.number' is possibly 'undefined'.
+components/ExamRoom.tsx(737,47): error TS2538: Type 'undefined' cannot be used as an index type.
+components/ExamRoom.tsx(738,61): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'number'.
+  Type 'undefined' is not assignable to type 'number'.
+components/ExamViewerModal.tsx(31,52): error TS7006: Parameter 'v' implicitly has an 'any' type.
+components/ExamViewerModal.tsx(35,60): error TS7006: Parameter 'acc' implicitly has an 'any' type.
+components/ExamViewerModal.tsx(35,65): error TS7006: Parameter 'v' implicitly has an 'any' type.
+components/ExamViewerModal.tsx(48,23): error TS18048: 'exam.questions' is possibly 'undefined'.
+components/ExamViewerModal.tsx(49,23): error TS18048: 'exam.questions' is possibly 'undefined'.
+components/ExamViewerModal.tsx(50,23): error TS18048: 'exam.questions' is possibly 'undefined'.
+components/ExamViewerModal.tsx(99,46): error TS7006: Parameter 'prev' implicitly has an 'any' type.
+components/ExamViewerModal.tsx(100,29): error TS7006: Parameter 'prev' implicitly has an 'any' type.
+components/ExamViewerModal.tsx(109,46): error TS7006: Parameter 'prev' implicitly has an 'any' type.
+components/ExamViewerModal.tsx(110,29): error TS7006: Parameter 'prev' implicitly has an 'any' type.
+components/ExamViewerModal.tsx(114,46): error TS7006: Parameter 'prev' implicitly has an 'any' type.
+components/ExamViewerModal.tsx(115,29): error TS7006: Parameter 'prev' implicitly has an 'any' type.
+components/LessonManager.tsx(60,28): error TS2345: Argument of type 'Omit<Lesson, "id" | "createdAt">' is not assignable to parameter of type 'Omit<Lesson, "id">'.
+  Property 'createdAt' is missing in type 'Omit<Lesson, "id" | "createdAt">' but required in type 'Omit<Lesson, "id">'.
+components/PDFExamCreator.tsx(55,29): error TS2345: Argument of type '{ sectionId: string; sectionName: string; questionType: string; totalQuestions: number; totalPoints: number; pointsPerQuestion: number; }' is not assignable to parameter of type 'SectionPointsConfig'.
+  Property 'part' is missing in type '{ sectionId: string; sectionName: string; questionType: string; totalQuestions: number; totalPoints: number; pointsPerQuestion: number; }' but required in type 'SectionPointsConfig'.
+components/PDFExamCreator.tsx(56,29): error TS2345: Argument of type '{ sectionId: string; sectionName: string; questionType: string; totalQuestions: number; totalPoints: number; pointsPerQuestion: number; trueFalseMode: string; }' is not assignable to parameter of type 'SectionPointsConfig'.
+  Property 'part' is missing in type '{ sectionId: string; sectionName: string; questionType: string; totalQuestions: number; totalPoints: number; pointsPerQuestion: number; trueFalseMode: string; }' but required in type 'SectionPointsConfig'.
+components/PDFExamCreator.tsx(57,29): error TS2345: Argument of type '{ sectionId: string; sectionName: string; questionType: string; totalQuestions: number; totalPoints: number; pointsPerQuestion: number; }' is not assignable to parameter of type 'SectionPointsConfig'.
+  Property 'part' is missing in type '{ sectionId: string; sectionName: string; questionType: string; totalQuestions: number; totalPoints: number; pointsPerQuestion: number; }' but required in type 'SectionPointsConfig'.
+components/PDFExamCreator.tsx(67,22): error TS2322: Type 'number' is not assignable to type 'string'.
+components/PDFExamCreator.tsx(67,139): error TS2322: Type 'string | null' is not assignable to type 'string | undefined'.
+  Type 'null' is not assignable to type 'string | undefined'.
+components/PDFExamCreator.tsx(75,22): error TS2322: Type 'number' is not assignable to type 'string'.
+components/PDFExamCreator.tsx(75,92): error TS2322: Type 'string | null' is not assignable to type 'string | undefined'.
+  Type 'null' is not assignable to type 'string | undefined'.
+components/PDFExamCreator.tsx(80,22): error TS2322: Type 'number' is not assignable to type 'string'.
+components/PDFExamCreator.tsx(80,94): error TS2322: Type 'string | null' is not assignable to type 'string | undefined'.
+  Type 'null' is not assignable to type 'string | undefined'.
+components/PDFExamCreator.tsx(87,24): error TS2322: Type 'number' is not assignable to type 'string'.
+components/PDFExamCreator.tsx(87,99): error TS2322: Type 'null' is not assignable to type 'string | undefined'.
+components/PDFExamCreator.tsx(92,134): error TS2322: Type 'string' is not assignable to type 'number'.
+components/PDFExamCreator.tsx(93,129): error TS2322: Type 'string' is not assignable to type 'number'.
+components/PDFExamCreator.tsx(94,122): error TS2322: Type 'string' is not assignable to type 'number'.
+components/PDFExamCreator.tsx(95,112): error TS2322: Type 'string' is not assignable to type 'number'.
+components/PDFExamCreator.tsx(231,11): error TS2353: Object literal may only specify known properties, and 'previewUrl' does not exist in type 'DriveUploadResult | ((prevState: DriveUploadResult | null) => DriveUploadResult | null)'.
+components/PDFExamCreator.tsx(534,86): error TS2322: Type '{ config: ExamPointsConfig; onChange: Dispatch<SetStateAction<ExamPointsConfig | null>>; onClose: () => void; isSaving: boolean; }' is not assignable to type 'IntrinsicAttributes & PointsConfigEditorProps'.
+  Property 'onClose' does not exist on type 'IntrinsicAttributes & PointsConfigEditorProps'.
+components/PDFExamRoom.tsx(87,23): error TS18048: 'exam.questions' is possibly 'undefined'.
+components/PDFExamRoom.tsx(88,23): error TS18048: 'exam.questions' is possibly 'undefined'.
+components/PDFExamRoom.tsx(89,23): error TS18048: 'exam.questions' is possibly 'undefined'.
+components/PDFExamRoom.tsx(90,26): error TS18048: 'exam.questions' is possibly 'undefined'.
+components/PDFExamRoom.tsx(112,25): error TS18048: 'roomLive.timeLimit' is possibly 'undefined'.
+components/PDFExamRoom.tsx(120,12): error TS18048: 'room.timeLimit' is possibly 'undefined'.
+components/PDFExamRoom.tsx(148,63): error TS7053: Element implicitly has an 'any' type because expression of type 'number' can't be used to index type '{}'.
+  No index signature with a parameter of type 'number' was found on type '{}'.
+components/PDFExamRoom.tsx(150,19): error TS7053: Element implicitly has an 'any' type because expression of type 'number' can't be used to index type '{}'.
+  No index signature with a parameter of type 'number' was found on type '{}'.
+components/PDFExamRoom.tsx(153,63): error TS7053: Element implicitly has an 'any' type because expression of type 'number' can't be used to index type '{}'.
+  No index signature with a parameter of type 'number' was found on type '{}'.
+components/PDFExamRoom.tsx(154,69): error TS7053: Element implicitly has an 'any' type because expression of type 'number' can't be used to index type '{}'.
+  No index signature with a parameter of type 'number' was found on type '{}'.
+components/PDFExamRoom.tsx(405,32): error TS2345: Argument of type '{ id: string; }' is not assignable to parameter of type 'Submission'.
+  Type '{ id: string; }' is missing the following properties from type 'Submission': studentInfo, score
+components/PointsConfigEditor.tsx(15,46): error TS18048: 'newSection.totalQuestions' is possibly 'undefined'.
+components/PointsConfigEditor.tsx(16,46): error TS18048: 'newSection.totalPoints' is possibly 'undefined'.
+components/PointsConfigEditor.tsx(16,71): error TS18048: 'newSection.totalQuestions' is possibly 'undefined'.
+components/PointsConfigEditor.tsx(74,20): error TS18048: 'section.totalQuestions' is possibly 'undefined'.
+components/PointsConfigEditor.tsx(74,50): error TS18048: 'section.totalPoints' is possibly 'undefined'.
+components/PointsConfigEditor.tsx(74,72): error TS18048: 'section.totalQuestions' is possibly 'undefined'.
+components/StudentHistory.tsx(71,22): error TS2345: Argument of type '{ id: string; }[]' is not assignable to parameter of type 'SetStateAction<Submission[]>'.
+  Type '{ id: string; }[]' is not assignable to type 'Submission[]'.
+    Type '{ id: string; }' is missing the following properties from type 'Submission': studentInfo, score
+components/StudentHistory.tsx(74,59): error TS2339: Property 'roomId' does not exist on type '{ id: string; }'.
+components/StudentHistory.tsx(82,37): error TS2345: Argument of type '{ id: string; }' is not assignable to parameter of type 'Room'.
+  Type '{ id: string; }' is missing the following properties from type 'Room': code, className, examId, showResultAfterSubmit, and 2 more.
+components/StudentHistory.tsx(108,30): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+components/StudentHistory.tsx(108,59): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+components/StudentHistory.tsx(110,39): error TS2339: Property 'examId' does not exist on type '{ id: string; }'.
+components/StudentHistory.tsx(111,36): error TS2740: Type '{ id: string; }' is missing the following properties from type 'Room': code, className, examId, showResultAfterSubmit, and 2 more.
+components/StudentHistory.tsx(122,28): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+components/StudentHistory.tsx(129,60): error TS2339: Property 'status' does not exist on type 'Submission'.
+components/StudentHistory.tsx(235,34): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+components/StudentHistory.tsx(284,17): error TS18048: 'sub.essayImages.length' is possibly 'undefined'.
+components/StudentHistory.tsx(284,48): error TS18048: 'sub.tabSwitchCount' is possibly 'undefined'.
+components/StudentHistory.tsx(291,20): error TS18048: 'sub.tabSwitchCount' is possibly 'undefined'.
+components/StudentLessonView.tsx(145,48): error TS2322: Type '{ size: number; stretch: string; }' is not assignable to type 'IntrinsicAttributes & LucideProps'.
+  Property 'stretch' does not exist on type 'IntrinsicAttributes & LucideProps'.
+components/StudentPortal.tsx(198,113): error TS2694: Namespace '"/app/applet/services/firebaseService"' has no exported member 'Class'.
+components/StudentPortal.tsx(433,9): error TS2353: Object literal may only specify known properties, and 'email' does not exist in type 'StudentInfo'.
+components/StudentPortal.tsx(444,21): error TS2339: Property 'status' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(452,31): error TS2339: Property 'status' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(473,16): error TS2339: Property 'type' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(490,16): error TS2339: Property 'status' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(492,33): error TS2339: Property 'classIds' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(492,51): error TS2339: Property 'classId' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(492,67): error TS2339: Property 'classId' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(495,52): error TS7006: Parameter 'id' implicitly has an 'any' type.
+components/StudentPortal.tsx(495,58): error TS18047: 'currentUser' is possibly 'null'.
+components/StudentPortal.tsx(497,39): error TS2339: Property 'classNames' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(497,57): error TS2339: Property 'classNames' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(497,87): error TS2339: Property 'className' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(504,46): error TS7006: Parameter 'id' implicitly has an 'any' type.
+components/StudentPortal.tsx(504,52): error TS18047: 'currentUser' is possibly 'null'.
+components/StudentPortal.tsx(505,27): error TS18047: 'currentUser' is possibly 'null'.
+components/StudentPortal.tsx(506,28): error TS18047: 'currentUser' is possibly 'null'.
+components/StudentPortal.tsx(513,13): error TS18047: 'currentUser' is possibly 'null'.
+components/StudentPortal.tsx(514,15): error TS18047: 'currentUser' is possibly 'null'.
+components/StudentPortal.tsx(515,9): error TS2353: Object literal may only specify known properties, and 'email' does not exist in type 'StudentInfo'.
+components/StudentPortal.tsx(515,16): error TS18047: 'currentUser' is possibly 'null'.
+components/StudentPortal.tsx(516,17): error TS18047: 'currentUser' is possibly 'null'.
+components/StudentPortal.tsx(521,32): error TS2339: Property 'settings' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(521,63): error TS2339: Property 'type' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(523,16): error TS2339: Property 'type' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(523,44): error TS2339: Property 'examIds' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(523,60): error TS2339: Property 'examIds' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(524,37): error TS2740: Type '{ id: string; }' is missing the following properties from type 'Room': code, className, examId, showResultAfterSubmit, and 2 more.
+components/StudentPortal.tsx(529,72): error TS18047: 'currentUser' is possibly 'null'.
+components/StudentPortal.tsx(529,93): error TS2339: Property 'examId' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(530,70): error TS18047: 'currentUser' is possibly 'null'.
+components/StudentPortal.tsx(530,91): error TS2339: Property 'examId' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(532,31): error TS2339: Property 'status' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(540,41): error TS2339: Property 'status' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(541,18): error TS2345: Argument of type '{ id: string; }' is not assignable to parameter of type 'Room'.
+  Type '{ id: string; }' is missing the following properties from type 'Room': code, className, examId, showResultAfterSubmit, and 2 more.
+components/StudentPortal.tsx(558,31): error TS2339: Property 'status' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(565,41): error TS2339: Property 'status' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(592,16): error TS2339: Property 'type' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(597,17): error TS2339: Property 'settings' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(597,51): error TS2339: Property 'allowAnonymous' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(602,16): error TS2339: Property 'status' does not exist on type '{ id: string; }'.
+components/StudentPortal.tsx(604,13): error TS2741: Property 'studentId' is missing in type '{ id: string; name: string; className: string | undefined; sbd: string; }' but required in type 'StudentInfo'.
+components/StudentPortal.tsx(611,18): error TS2345: Argument of type '{ id: string; }' is not assignable to parameter of type 'Room'.
+  Type '{ id: string; }' is missing the following properties from type 'Room': code, className, examId, showResultAfterSubmit, and 2 more.
+components/StudentPortal.tsx(1377,16): error TS2367: This comparison appears to be unintentional because the types '"join"' and '"practice"' have no overlap.
+components/SubmissionDetailView.tsx(59,26): error TS18048: 'currentExam.questions' is possibly 'undefined'.
+components/SubmissionDetailView.tsx(60,26): error TS18048: 'currentExam.questions' is possibly 'undefined'.
+components/SubmissionDetailView.tsx(61,26): error TS18048: 'currentExam.questions' is possibly 'undefined'.
+components/TeacherDashboard.tsx(344,78): error TS2339: Property 'correct' does not exist on type '{ details: any; total: number; totalIdeas: number; points: number; correctIdeas: number; }'.
+components/TeacherDashboard.tsx(353,17): error TS18048: 'a.duration' is possibly 'undefined'.
+components/TeacherDashboard.tsx(353,30): error TS18048: 'b.duration' is possibly 'undefined'.
+components/TeacherDashboard.tsx(412,22): error TS2345: Argument of type 'number | undefined' is not assignable to parameter of type 'SetStateAction<number>'.
+  Type 'undefined' is not assignable to type 'SetStateAction<number>'.
+components/TeacherDashboard.tsx(419,17): error TS2345: Argument of type 'string' is not assignable to parameter of type 'SetStateAction<"practice" | "exam">'.
+components/TeacherDashboard.tsx(479,30): error TS2345: Argument of type '{ maxScore: number; sections: { sectionId: string; sectionName: string; questionType: string; totalQuestions: number; totalPoints: number; pointsPerQuestion: number; }[]; }' is not assignable to parameter of type 'SetStateAction<ExamPointsConfig | null>'.
+  Type '{ maxScore: number; sections: { sectionId: string; sectionName: string; questionType: string; totalQuestions: number; totalPoints: number; pointsPerQuestion: number; }[]; }' is not assignable to type 'ExamPointsConfig'.
+    Types of property 'sections' are incompatible.
+      Type '{ sectionId: string; sectionName: string; questionType: string; totalQuestions: number; totalPoints: number; pointsPerQuestion: number; }[]' is not assignable to type 'SectionPointsConfig[]'.
+        Property 'part' is missing in type '{ sectionId: string; sectionName: string; questionType: string; totalQuestions: number; totalPoints: number; pointsPerQuestion: number; }' but required in type 'SectionPointsConfig'.
+components/TeacherDashboard.tsx(490,29): error TS2339: Property 'timeLimit' does not exist on type '{ questions: ParsedQuestion[]; }'.
+components/TeacherDashboard.tsx(495,23): error TS2339: Property 'images' does not exist on type '{ questions: ParsedQuestion[]; }'.
+components/TeacherDashboard.tsx(696,13): error TS2561: Object literal may only specify known properties, but 'solutionDriveFileId' does not exist in type 'Partial<Exam>'. Did you mean to write 'solutionDriveUrl'?
+components/TeacherDashboard.tsx(1194,86): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+components/TeacherDashboard.tsx(1205,170): error TS2339: Property 'join' does not exist on type 'string'.
+components/TeacherDashboard.tsx(1420,86): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+components/TeacherDashboard.tsx(1431,170): error TS2339: Property 'join' does not exist on type 'string'.
+components/TeacherDashboard.tsx(1508,60): error TS2339: Property 'status' does not exist on type 'Submission'.
+components/TeacherDashboard.tsx(1509,69): error TS2339: Property 'status' does not exist on type '{ totalScore: any; id: string; studentInfo: StudentInfo; score: number; roomId?: string | undefined; roomCode?: string | undefined; examId?: string | undefined; answers?: any; ... 10 more ...; scoreBreakdown?: any; } | { ...; }'.
+  Property 'status' does not exist on type '{ totalScore: any; id: string; studentInfo: StudentInfo; score: number; roomId?: string | undefined; roomCode?: string | undefined; examId?: string | undefined; answers?: any; ... 10 more ...; scoreBreakdown?: any; }'.
+components/TeacherDashboard.tsx(1514,97): error TS2554: Expected 1 arguments, but got 2.
+components/TeacherDashboard.tsx(1531,52): error TS2339: Property 'status' does not exist on type 'Submission'.
+components/TeacherDashboard.tsx(1552,60): error TS2339: Property 'status' does not exist on type 'Submission'.
+components/TeacherDashboard.tsx(1553,62): error TS2339: Property 'totalQuestions' does not exist on type 'Submission'.
+components/TeacherDashboard.tsx(1554,61): error TS2339: Property 'answeredCount' does not exist on type 'Submission'.
+components/TeacherDashboard.tsx(1559,43): error TS2339: Property 'lastActive' does not exist on type 'Submission'.
+components/TeacherDashboard.tsx(1560,76): error TS2339: Property 'lastActive' does not exist on type 'Submission'.
+components/TeacherDashboard.tsx(1565,63): error TS2339: Property 'timeLeft' does not exist on type 'Submission'.
+components/TeacherDashboard.tsx(1566,43): error TS2339: Property 'timeLeft' does not exist on type 'Submission'.
+components/TeacherDashboard.tsx(1566,66): error TS2339: Property 'timeLeft' does not exist on type 'Submission'.
+components/TeacherDashboard.tsx(1566,83): error TS2339: Property 'timeLeft' does not exist on type 'Submission'.
+components/TeacherDashboard.tsx(1566,103): error TS2339: Property 'lastActive' does not exist on type 'Submission'.
+components/TeacherDashboard.tsx(1567,91): error TS2339: Property 'lastActive' does not exist on type 'Submission'.
+components/TeacherDashboard.tsx(1568,73): error TS2339: Property 'timeLeft' does not exist on type 'Submission'.
+components/TeacherDashboard.tsx(1587,59): error TS2339: Property 'focusStatus' does not exist on type 'Submission'.
+components/TeacherDashboard.tsx(1609,48): error TS2339: Property 'tabSwitchWarnings' does not exist on type 'Submission'.
+components/TeacherDashboard.tsx(1609,73): error TS2339: Property 'tabSwitchWarnings' does not exist on type 'Submission'.
+components/TeacherDashboard.tsx(1612,52): error TS2339: Property 'tabSwitchWarnings' does not exist on type 'Submission'.
+components/TeacherDashboard.tsx(1731,65): error TS2339: Property 'status' does not exist on type '{ totalScore: any; id: string; studentInfo: StudentInfo; score: number; roomId?: string | undefined; roomCode?: string | undefined; examId?: string | undefined; answers?: any; ... 10 more ...; scoreBreakdown?: any; } | { ...; }'.
+  Property 'status' does not exist on type '{ totalScore: any; id: string; studentInfo: StudentInfo; score: number; roomId?: string | undefined; roomCode?: string | undefined; examId?: string | undefined; answers?: any; ... 10 more ...; scoreBreakdown?: any; }'.
+components/TeacherDashboard.tsx(1738,66): error TS2339: Property 'status' does not exist on type '{ totalScore: any; id: string; studentInfo: StudentInfo; score: number; roomId?: string | undefined; roomCode?: string | undefined; examId?: string | undefined; answers?: any; ... 10 more ...; scoreBreakdown?: any; } | { ...; }'.
+  Property 'status' does not exist on type '{ totalScore: any; id: string; studentInfo: StudentInfo; score: number; roomId?: string | undefined; roomCode?: string | undefined; examId?: string | undefined; answers?: any; ... 10 more ...; scoreBreakdown?: any; }'.
+components/TeacherDashboard.tsx(1744,40): error TS18048: 'sub.tabSwitchCount' is possibly 'undefined'.
+components/TeacherDashboard.tsx(1765,76): error TS2554: Expected 1 arguments, but got 2.
+components/TeacherDashboard.tsx(1924,23): error TS2322: Type 'any[] | undefined' is not assignable to type 'ParsedQuestion[]'.
+  Type 'undefined' is not assignable to type 'ParsedQuestion[]'.
+components/TeacherDashboard.tsx(2171,71): error TS2367: This comparison appears to be unintentional because the types 'number | undefined' and 'string' have no overlap.
+components/TeacherDashboard.tsx(2174,72): error TS2367: This comparison appears to be unintentional because the types 'number | undefined' and 'string' have no overlap.
+components/TuitionReport.tsx(265,107): error TS18048: 'selectedClass' is possibly 'undefined'.
+components/TuitionReport.tsx(384,92): error TS18048: 'selectedClass' is possibly 'undefined'.
+server.ts(7,23): error TS7016: Could not find a declaration file for module 'jsdom'. '/app/applet/node_modules/jsdom/lib/api.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/jsdom` if it exists or add a new declaration (.d.ts) file containing `declare module 'jsdom';`
+server.ts(66,26): error TS7006: Parameter 'el' implicitly has an 'any' type.
+server.ts(116,11): error TS18046: 'span' is of type 'unknown'.
+server.ts(117,24): error TS18046: 'span' is of type 'unknown'.
+server.ts(119,18): error TS18046: 'span' is of type 'unknown'.
+server.ts(120,33): error TS18046: 'span' is of type 'unknown'.
+server.ts(129,29): error TS7006: Parameter 'el' implicitly has an 'any' type.
+services/firebaseService.ts(107,11): error TS2322: Type 'null' is not assignable to type 'string | undefined'.
+services/firebaseService.ts(123,9): error TS2322: Type 'string | null' is not assignable to type 'string | undefined'.
+  Type 'null' is not assignable to type 'string | undefined'.

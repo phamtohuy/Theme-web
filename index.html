@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- [FIXED]: Ngừng zoom trên iPhone (iOS) khi focus vào thẻ input/form -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    
+    <!-- PWA & Apple iOS Capabilities -->
+    <meta name="theme-color" content="#1565c0" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Marie Curie" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+    
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <title>Ứng dụng ôn tập và thi trực tuyến</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']],
+          displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        },
+        chtml: {
+          scale: 1,
+          mtextInheritFont: true,
+          matchFontHeight: false
+        },
+        svg: {
+          fontCache: 'global'
+        }
+      };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script type="module" src="/main.tsx"></script>
+
+    <!-- Bảo mật ứng dụng -->
+    <script>
+      document.addEventListener('contextmenu', event => event.preventDefault());
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'F12' || 
+            (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'J' || e.key === 'C')) || 
+            (e.metaKey && e.altKey && (e.key === 'I' || e.key === 'J' || e.key === 'C')) ||
+            (e.ctrlKey && e.key === 'U') ||
+            (e.metaKey && e.key === 'U')) {
+          e.preventDefault();
+        }
+      });
+      // Ngăn chặn kéo thả hình ảnh
+      document.addEventListener('dragstart', function(e) {
+        if (e.target.nodeName.toUpperCase() == "IMG") {
+          e.preventDefault();
+        }
+      });
+    </script>
+
+    <!-- Đăng ký Service Worker cho PWA & Push Notifications -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/firebase-messaging-sw.js')
+            .then((reg) => {
+              console.log('[PWA] Service Worker đăng ký thành công với scope:', reg.scope);
+            })
+            .catch((err) => {
+              console.error('[PWA] Đăng ký Service Worker thất bại:', err);
+            });
+        });
+      }
+    </script>
+  </body>
+</html>
